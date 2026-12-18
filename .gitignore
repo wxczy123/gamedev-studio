@@ -1,0 +1,26 @@
+node_modules/
+dist/
+release/
+.lab/
+*.log
+.godot/
+*.import
+*.tsbuildinfo
+.env*
+
+# Machine-local tools and workspaces
+.codex/
+.agents/
+[Ss][Kk][Ii][Ll][Ll][Ss]/
+SKILL.md
+plugins/
+StudioData/
+*.sqlite*
+*.db
+*.pem
+*.pfx
+*.key
+auth.json
+credentials*.json
+secrets*.json
+.npmrc
