@@ -1,5 +1,7 @@
 # Gamedev Studio
 
+**简体中文** · [English](README.en.md)
+
 面向个人游戏制作人的 Windows 本地 AI 游戏开发工作站。用 Codex 在指定工程里开发，直接试玩 Godot 游戏，在截图上圈出需要调整的地方，再回到同一个场景复测。
 
 ![Gamedev Studio 工作台和随附示例《星灯海岸》](docs/workbench.png)
