@@ -7,10 +7,10 @@ Gamedev Studio 随附的原创 Godot 4 样例。用 ← → 或 A、D 移动，�
 - `tests/smoke.gd` 用游戏自身的移动与按键处理逻辑检查两个入口、拾取、遗漏和重试。
 - `art/` 保存可直接编辑的像素画；`coast.gd` 管理玩法和光效，`hud.gd` 负责目标与操作提示。进度只在本局内存中保存。
 
-在 Studio 中导入此目录即可试玩。也可在工程目录运行以下 PowerShell 命令，将 Godot 路径换成本机位置。
+在 Studio 中导入此目录即可试玩。也可在工程目录运行以下 PowerShell 命令。如果 Godot 未加入 PATH，请将 `godot.exe` 换成本机可执行文件的完整路径。
 
 ```powershell
-$godot = 'D:/Godot/4.7.2-stable/Godot_v4.7.2-stable_win64_console.exe'
+$godot = 'godot.exe'
 & $godot --path $PWD
 & $godot --path $PWD res://lantern.tscn
 & $godot --path $PWD --headless --script res://tests/smoke.gd
